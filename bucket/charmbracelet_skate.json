@@ -17,6 +17,11 @@
     "github": "https://github.com/charmbracelet/skate"
   },
   "autoupdate": {
-    "url": "https://github.com/charmbracelet/skate/releases/download/v$version/skate_$version_Windows_$architecture.zip"
+    "64bit": {
+      "url": "https://github.com/charmbracelet/skate/releases/download/v$version/skate_$version_Windows_x86_64.zip"
+    },
+    "32bit": {
+      "url": "https://github.com/charmbracelet/skate/releases/download/v$version/skate_$version_Windows_i386.zip"
+    }
   }
 }
