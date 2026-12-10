@@ -84,7 +84,13 @@ function Get-GitHubUrlFromData {
     )
 
     if ($Data.psobject.properties.name -contains 'checkver') {
-        if ($Data.checkver.psobject.properties.name -contains 'github') {
+        if ($Data.checkver -is [string]) {
+            # Scoop pattern: "checkver": "github" with a GitHub homepage
+            if ($Data.checkver -eq 'github' -and $Data.psobject.properties.name -contains 'homepage') {
+                return $Data.homepage
+            }
+        } elseif ($Data.checkver.psobject.properties.name -contains 'github') {
+            # Scoop pattern: explicit checkver.github, homepage may be non-GitHub
             return $Data.checkver.github
         }
     }
