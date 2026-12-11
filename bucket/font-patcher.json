@@ -1,0 +1,16 @@
+{
+  "version": "3.5.1",
+  "description": "Nerd Fonts font-patcher: a FontForge script that patches fonts with 10,000+ glyphs and icons",
+  "homepage": "https://www.nerdfonts.com/",
+  "license": "MIT",
+  "depends": "extras/fontforge",
+  "url": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FontPatcher.zip",
+  "hash": "42bcb32145499a35732274c7fc48deb434ad0d2e0e118f98527c1479c6fa251a",
+  "notes": "Run the patcher through FontForge, e.g.: fontforge -script \"$dir\\font-patcher\" --complete <font file>",
+  "checkver": {
+    "github": "https://github.com/ryanoasis/nerd-fonts"
+  },
+  "autoupdate": {
+    "url": "https://github.com/ryanoasis/nerd-fonts/releases/download/v$version/FontPatcher.zip"
+  }
+}
